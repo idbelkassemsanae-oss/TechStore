@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="sanae.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce boutique de vetements</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1><em>IDRA</em></h1>
+        </div>
+        <nav class="navigation">
+            <a href="#" onclick="afficherAcceuil()">Accueil</a>
+            <a href="#" onclick="afficherCatalogue()">Catalogue</a>
+            <a href="#" onclick="afficherPanier()">Panier</a>
+            <a href="#" onclick="afficherConnexion()">Connexion</a>
+        </nav>
+    </header>
+
+    <!-- INTRODUCTION -->
+    <section class="introduction" id="accueil">
+        <h2>Bienvenue dans la boutique <em>IDRA</em></h2>
+        <p>
+            Découvrez nos dernières collections mode exclusivement dédiées à la femme moderne.  
+            Explorez une grande variété de vêtements adaptés à tous les styles : robes, t-shirts, pantalons, ensembles, tailleurs, manteaux et bien plus.
+        </p>
+        <img src="marque.jpg(1).jpg" alt="Vêtements Femme" />
+    </section>
+           <!-- CATALOGUE -->
+<main id="main-catalogue" style="display: none;">
+  <h2 id="titre-catalogue">Catalogue Femme</h2>
+
+         <!-- CATEGORIES -->
+      <section id="categories" class="sous-categories">
+      <h3>Choisissez une catégorie :</h3>
+      <div class="boutons-categories">
+          <button onclick="filtrerCategorie('robes')">Robes</button>
+          <button onclick="filtrerCategorie('t-shirts')">T-shirts</button>
+          <button onclick="filtrerCategorie('pantalons')">Pantalons</button>
+          <button onclick="filtrerCategorie('chemises')">Chemises</button>
+          <button onclick="filtrerCategorie('ensembles')">Ensembles</button>
+          <button onclick="filtrerCategorie('pyjamas')">Pyjamas</button>
+          <button onclick="filtrerCategorie('tailleurs')">Tailleurs</button>
+          <button onclick="filtrerCategorie('manteaux')">Manteaux</button>
+          <button onclick="filtrerCategorie('vestes')">Vestes</button>
+          <button onclick="filtrerCategorie('sweats')">Sweats</button>
+          <button onclick="filtrerCategorie('jupes')">Jupes</button>
+          <button onclick="filtrerCategorie('combinaisons')">Combinaisons</button>
+
+      </div>
+  </section>
+
+  <!-- PRODUITS -->
+  <section id="produits" class="catalogue" style="display: none;"></section>
+</main>
+
+            <!-- Les produits apparaîtront ici -->
+        </section>
+    </main>
+
+    <!-- PANIER -->
+    <section id="panier" class="panier-apercu" style="display: none;">
+        <h2>Votre panier</h2>
+        <div id="panier-contenu">
+            <p>Aucun article ajouté pour le moment.</p>
+        </div>
+        <p id="total-somme">Total: 0 €</p>
+    </section>
+    
+    <!-- CONNEXION -->
+   <div class="connexioncontainer">
+     <section id="connexion" class="connexion" style="display: none;">
+        <h2>Connexion</h2>
+        <form>
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <label for="motdepasse">Mot de Passe</label>
+            <input type="password" id="motdepasse" name="motdepasse" required>
+            <button type="submit">Se connecter</button>
+        </form> 
+     </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email : contact@idra-fashion.com</p>
+                <p>Téléphone : +212 6123 456 78</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens utiles</h4>
+                <ul>
+                    <li><a href="#" onclick="afficherAcceuil()">Accueil</a></li>
+                    <li><a href="#" onclick="afficherCatalogue()">Catalogue</a></li>
+                    <li><a href="#" onclick="afficherConnexion()">Connexion</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <p>Instagram | Facebook | TikTok</p>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2025 <em>IDRA</em> - Tous droits réservés</p>
+    </footer>
+
+    <script src="sanae.js"></script>
+</body>
+</html> 
